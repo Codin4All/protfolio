@@ -23,7 +23,7 @@ class _ProjectCardState extends State<ProjectCard> {
         curve: Curves.easeOutCubic,
         transform: Matrix4.translationValues(0, _hovered ? -5 : 0, 0),
         height: 458,
-        clipBehavior: Clip.antiAlias,
+        clipBehavior: Clip.hardEdge,
         decoration: BoxDecoration(
           color: AppColors.surface.withValues(alpha: 0.86),
           borderRadius: BorderRadius.circular(18),

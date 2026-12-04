@@ -3,7 +3,6 @@ import '../data/portfolio_data.dart';
 import '../theme/app_theme.dart';
 import 'gradient_button.dart';
 import 'profile_console.dart';
-import 'section_wrapper.dart';
 import 'social_links.dart';
 
 part 'hero_section/section.dart';

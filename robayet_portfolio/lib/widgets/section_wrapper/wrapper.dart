@@ -27,63 +27,61 @@ class SectionWrapper extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final mobile = isMobile(context);
-    return SectionReveal(
-      child: Container(
-        width: double.infinity,
-        decoration: BoxDecoration(color: background ?? AppColors.bg),
-        child: Stack(
-          children: [
-            if (ambientGlow != null)
-              Positioned(
-                top: -170,
-                left: 0,
-                right: 0,
-                height: 620,
-                child: IgnorePointer(
-                  child: DecoratedBox(
-                    decoration: BoxDecoration(
-                      gradient: RadialGradient(
-                        center: const Alignment(0, -0.1),
-                        radius: 1,
-                        colors: [
-                          ambientGlow!.withValues(alpha: 0.2),
-                          Colors.transparent,
-                        ],
-                      ),
+    return Container(
+      width: double.infinity,
+      decoration: BoxDecoration(color: background ?? AppColors.bg),
+      child: Stack(
+        children: [
+          if (ambientGlow != null)
+            Positioned(
+              top: -170,
+              left: 0,
+              right: 0,
+              height: 620,
+              child: IgnorePointer(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: RadialGradient(
+                      center: const Alignment(0, -0.1),
+                      radius: 1,
+                      colors: [
+                        ambientGlow!.withValues(alpha: 0.2),
+                        Colors.transparent,
+                      ],
                     ),
                   ),
                 ),
               ),
-            const Positioned.fill(
-              child: IgnorePointer(child: CustomPaint(painter: _GridPainter())),
             ),
-            Padding(
-              padding: EdgeInsets.symmetric(
-                  vertical: mobile ? 62 : 88, horizontal: mobile ? 20 : 40),
-              child: Center(
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 1280),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      _SectionHeading(
-                        title: title,
-                        titleWidget: titleWidget,
-                        eyebrow: eyebrow ?? title.toUpperCase(),
-                        subtitle: subtitle,
-                        mobile: mobile,
-                        eyebrowPill: eyebrowPill,
-                        showHeadingAccent: showHeadingAccent,
-                      ),
-                      SizedBox(height: mobile ? 34 : 48),
-                      child,
-                    ],
-                  ),
+          const Positioned.fill(
+            child: IgnorePointer(child: CustomPaint(painter: _GridPainter())),
+          ),
+          Padding(
+            padding: EdgeInsets.symmetric(
+                vertical: mobile ? 62 : 88, horizontal: mobile ? 20 : 40),
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 1280),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _SectionHeading(
+                      title: title,
+                      titleWidget: titleWidget,
+                      eyebrow: eyebrow ?? title.toUpperCase(),
+                      subtitle: subtitle,
+                      mobile: mobile,
+                      eyebrowPill: eyebrowPill,
+                      showHeadingAccent: showHeadingAccent,
+                    ),
+                    SizedBox(height: mobile ? 34 : 48),
+                    child,
+                  ],
                 ),
               ),
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

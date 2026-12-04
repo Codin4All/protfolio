@@ -58,11 +58,9 @@ class _SkillsSectionState extends State<SkillsSection> {
                   runSpacing: 14,
                   children: [
                     for (final skill in _visibleSkills)
-                      SectionReveal(
-                        child: SizedBox(
-                          width: cardWidth,
-                          child: _SkillCard(skill: skill),
-                        ),
+                      SizedBox(
+                        width: cardWidth,
+                        child: _SkillCard(skill: skill),
                       ),
                   ],
                 );

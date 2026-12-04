@@ -59,68 +59,54 @@ class _NotificationToast extends StatelessWidget {
   const _NotificationToast({required this.width});
 
   @override
-  Widget build(BuildContext context) => ClipRRect(
-        borderRadius: BorderRadius.circular(8),
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10),
-          child: Container(
-            width: width,
-            padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 5),
-            decoration: BoxDecoration(
-              color: const Color(0xFF111A29).withValues(alpha: 0.93),
-              borderRadius: BorderRadius.circular(8),
-              border:
-                  Border.all(color: AppColors.accent.withValues(alpha: 0.38)),
-              boxShadow: [
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.3),
-                  blurRadius: 12,
-                  offset: const Offset(0, 5),
-                ),
-              ],
+  Widget build(BuildContext context) => Container(
+        width: width,
+        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 5),
+        decoration: BoxDecoration(
+          color: const Color(0xFF111A29),
+          borderRadius: BorderRadius.circular(8),
+          border: Border.all(color: AppColors.accent.withValues(alpha: 0.38)),
+        ),
+        child: Row(
+          children: [
+            Container(
+              width: 20,
+              height: 20,
+              decoration: BoxDecoration(
+                color: AppColors.accent.withValues(alpha: 0.14),
+                borderRadius: BorderRadius.circular(6),
+              ),
+              child: const Icon(Icons.notifications_active_rounded,
+                  color: AppColors.accent, size: 12),
             ),
-            child: Row(
-              children: [
-                Container(
-                  width: 20,
-                  height: 20,
-                  decoration: BoxDecoration(
-                    color: AppColors.accent.withValues(alpha: 0.14),
-                    borderRadius: BorderRadius.circular(6),
+            const SizedBox(width: 6),
+            const Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    'Task reminder',
+                    style: TextStyle(
+                      color: AppColors.text,
+                      fontSize: 6.5,
+                      fontWeight: FontWeight.w800,
+                    ),
                   ),
-                  child: const Icon(Icons.notifications_active_rounded,
-                      color: AppColors.accent, size: 12),
-                ),
-                const SizedBox(width: 6),
-                const Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        'Task reminder',
-                        style: TextStyle(
-                          color: AppColors.text,
-                          fontSize: 6.5,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      ),
-                      SizedBox(height: 2),
-                      Text(
-                        'Local notification - just now',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          color: AppColors.muted,
-                          fontSize: 5,
-                        ),
-                      ),
-                    ],
+                  SizedBox(height: 2),
+                  Text(
+                    'Local notification - just now',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: AppColors.muted,
+                      fontSize: 5,
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
-          ),
+          ],
         ),
       );
 }

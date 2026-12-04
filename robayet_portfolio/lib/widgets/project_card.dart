@@ -1,7 +1,7 @@
-import 'dart:ui';
 import 'package:flutter/material.dart';
 import '../models/project_model.dart';
 import '../screens/project_details_screen.dart';
+import 'section_wrapper.dart';
 import '../theme/app_theme.dart';
 import 'social_links.dart';
 

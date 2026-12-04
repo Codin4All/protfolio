@@ -63,9 +63,7 @@ class _ProfileDetails extends StatelessWidget {
               for (final metric in metrics)
                 SizedBox(
                   width: width,
-                  child: SectionReveal(
-                    child: _AboutMetric(metric: metric),
-                  ),
+                  child: _AboutMetric(metric: metric),
                 ),
             ],
           );

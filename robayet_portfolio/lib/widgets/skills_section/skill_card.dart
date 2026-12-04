@@ -19,23 +19,6 @@ class _SkillCardState extends State<_SkillCard> {
     return AppColors.muted;
   }
 
-  Color get _symbolColor {
-    switch (widget.skill.category) {
-      case 'Mobile Apps':
-        return const Color(0xFF55BDF2);
-      case 'Backend & APIs':
-        return AppColors.pink;
-      case 'Databases & ORMs':
-        return AppColors.accent;
-      case 'IoT & Embedded':
-        return const Color(0xFF55D7A4);
-      case 'Tools & IDE':
-        return AppColors.violet;
-      default:
-        return AppColors.accent;
-    }
-  }
-
   @override
   Widget build(BuildContext context) {
     final skill = widget.skill;

@@ -1,12 +1,64 @@
 part of '../project_card.dart';
 
-class _ProjectPreview extends StatelessWidget {
+class _ProjectPreview extends StatefulWidget {
   final ProjectModel project;
 
   const _ProjectPreview({required this.project});
 
   @override
+  State<_ProjectPreview> createState() => _ProjectPreviewState();
+}
+
+class _ProjectPreviewState extends State<_ProjectPreview> {
+  ScrollController? _scrollController;
+  bool _scopeResolved = false;
+  bool _previewReady = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final nextController = ScrollRevealScope.maybeOf(context);
+    if (_scopeResolved && identical(nextController, _scrollController)) return;
+    _scopeResolved = true;
+
+    _scrollController?.removeListener(_checkVisibility);
+    _scrollController = nextController;
+    if (_scrollController == null) {
+      _previewReady = true;
+      return;
+    }
+
+    _scrollController!.addListener(_checkVisibility);
+    WidgetsBinding.instance.addPostFrameCallback((_) => _checkVisibility());
+  }
+
+  void _checkVisibility() {
+    if (_previewReady || !mounted) return;
+    final renderObject = context.findRenderObject();
+    if (renderObject is! RenderBox || !renderObject.hasSize) return;
+
+    final top = renderObject.localToGlobal(Offset.zero).dy;
+    final bottom = top + renderObject.size.height;
+    final screenHeight = MediaQuery.sizeOf(context).height;
+    if (top < screenHeight * 1.35 && bottom > -screenHeight * 0.35) {
+      _scrollController?.removeListener(_checkVisibility);
+      setState(() => _previewReady = true);
+    }
+  }
+
+  @override
+  void dispose() {
+    _scrollController?.removeListener(_checkVisibility);
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    if (!_previewReady) {
+      return const ColoredBox(color: AppColors.surface2);
+    }
+
+    final project = widget.project;
     if (project.detailsKind == ProjectDetailsKind.languageLearning) {
       return const _LanguageLearningPreview();
     }
@@ -30,6 +82,9 @@ class _ProjectPreview extends StatelessWidget {
             project.image,
             fit: fit,
             alignment: Alignment.center,
+            cacheWidth:
+                (constraints.maxWidth * MediaQuery.devicePixelRatioOf(context))
+                    .round(),
           );
         },
       );
@@ -111,9 +166,8 @@ class _ProjectPreview extends StatelessWidget {
           right: 13,
           child: _PreviewBadge(
             label: project.featured ? 'Featured' : 'Case Study',
-            icon: project.featured
-                ? Icons.star_rounded
-                : Icons.checklist_rounded,
+            icon:
+                project.featured ? Icons.star_rounded : Icons.checklist_rounded,
             color: project.featured ? AppColors.pink : AppColors.violet,
           ),
         ),
@@ -177,7 +231,8 @@ class _RandomQuotePreview extends StatelessWidget {
                 width: 330,
                 constraints: const BoxConstraints(maxWidth: 390),
                 margin: const EdgeInsets.fromLTRB(24, 39, 24, 10),
-                padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 11),
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 18, vertical: 11),
                 decoration: BoxDecoration(
                   color: const Color(0xFF111827).withValues(alpha: 0.94),
                   borderRadius: BorderRadius.circular(13),
@@ -225,7 +280,8 @@ class _RandomQuotePreview extends StatelessWidget {
               bottom: 12,
               right: 24,
               child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 6),
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 11, vertical: 6),
                 decoration: BoxDecoration(
                   gradient: AppColors.accentGradient,
                   borderRadius: BorderRadius.circular(20),
@@ -264,33 +320,27 @@ class _PreviewBadge extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => ClipRRect(
-        borderRadius: BorderRadius.circular(20),
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: 8, sigmaY: 8),
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
-            decoration: BoxDecoration(
-              color: const Color(0xFF080A14).withValues(alpha: 0.76),
-              borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: color.withValues(alpha: 0.34)),
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 5),
+        decoration: BoxDecoration(
+          color: const Color(0xFF080A14),
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: color.withValues(alpha: 0.34)),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon, size: 12, color: color),
+            const SizedBox(width: 5),
+            Text(
+              label,
+              style: TextStyle(
+                color: AppColors.text,
+                fontSize: 9,
+                fontWeight: FontWeight.w800,
+              ),
             ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Icon(icon, size: 12, color: color),
-                const SizedBox(width: 5),
-                Text(
-                  label,
-                  style: TextStyle(
-                    color: AppColors.text,
-                    fontSize: 9,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
-              ],
-            ),
-          ),
+          ],
         ),
       );
 }
@@ -459,7 +509,8 @@ class _ProviderCartPreview extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: const Color(0xFFF3F4FA),
                     borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.white.withValues(alpha: 0.5)),
+                    border:
+                        Border.all(color: Colors.white.withValues(alpha: 0.5)),
                     boxShadow: [
                       BoxShadow(
                         color: Colors.black.withValues(alpha: 0.2),
@@ -645,8 +696,7 @@ class _ProviderCartMiniTotal extends StatelessWidget {
             child: Text(label,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
-                    color: Color(0xFF707070), fontSize: 5)),
+                style: const TextStyle(color: Color(0xFF707070), fontSize: 5)),
           ),
           Text(value,
               style: const TextStyle(
@@ -787,7 +837,8 @@ class _LanguageLearningPreview extends StatelessWidget {
                             SizedBox(height: 2),
                             _LanguageLessonPreview(
                                 title: 'Nice to meet you.',
-                                translation: 'আপনার সাথে পরিচিত হয়ে ভালো লাগল'),
+                                translation:
+                                    'আপনার সাথে পরিচিত হয়ে ভালো লাগল'),
                             SizedBox(height: 2),
                             _LanguageLessonPreview(
                                 title: 'Could you help me?',
@@ -807,7 +858,8 @@ class _LanguageLearningPreview extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: const Color(0xFFF4F5FB),
                     borderRadius: BorderRadius.circular(10),
-                    border: Border.all(color: Colors.white.withValues(alpha: 0.6)),
+                    border:
+                        Border.all(color: Colors.white.withValues(alpha: 0.6)),
                     boxShadow: [
                       BoxShadow(
                         color: Colors.black.withValues(alpha: 0.2),
@@ -850,8 +902,8 @@ class _LanguageLearningPreview extends StatelessWidget {
                       const SizedBox(height: 5),
                       const Text('Choose the correct translation',
                           maxLines: 2,
-                          style: TextStyle(
-                              color: Color(0xFF797979), fontSize: 5)),
+                          style:
+                              TextStyle(color: Color(0xFF797979), fontSize: 5)),
                       const SizedBox(height: 5),
                       const _LanguageAnswerOption(label: 'আমি বইটি পড়েছিলাম'),
                       const SizedBox(height: 3),

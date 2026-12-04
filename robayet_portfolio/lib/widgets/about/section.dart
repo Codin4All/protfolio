@@ -49,13 +49,11 @@ class AboutSection extends StatelessWidget {
           const SizedBox(height: 68),
           KeyedSubtree(
             key: educationKey,
-            child: const SectionReveal(child: _EducationHeading()),
+            child: const _EducationHeading(),
           ),
           const SizedBox(height: 27),
           for (var index = 0; index < _educationEntries.length; index++) ...[
-            SectionReveal(
-              child: _EducationCard(entry: _educationEntries[index]),
-            ),
+            _EducationCard(entry: _educationEntries[index]),
             if (index != _educationEntries.length - 1)
               const SizedBox(height: 22),
           ],

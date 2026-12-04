@@ -86,12 +86,9 @@ class _CertificatesSectionState extends State<CertificatesSection> {
                         runSpacing: 22,
                         children: [
                           for (final certificate in _visibleCertificates)
-                            SectionReveal(
-                              child: SizedBox(
-                                width: width,
-                                child:
-                                    _CertificateCard(certificate: certificate),
-                              ),
+                            SizedBox(
+                              width: width,
+                              child: _CertificateCard(certificate: certificate),
                             ),
                         ],
                       );
