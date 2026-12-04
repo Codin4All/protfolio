@@ -285,7 +285,7 @@ const certificates = [
     issuer: 'Technical & Further Education (BUBT-TAFE)',
     year: 'Date not shown',
     category: 'Awards & Conferences',
-    image: 'assets/certificates/shift_left_security_sqa.jpeg',
+    image: 'assets/certificates/WhatsApp_Image.jpeg',
     description:
         'Participation certificate awarded to Ferdoce Siam for successfully '
         'completing and actively participating in the Shift-Left Security '
