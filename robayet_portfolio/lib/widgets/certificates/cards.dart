@@ -25,21 +25,11 @@ class _CredentialFilterChip extends StatelessWidget {
               curve: Curves.easeOutCubic,
               padding: const EdgeInsets.symmetric(horizontal: 19, vertical: 11),
               decoration: BoxDecoration(
-                gradient: selected ? AppColors.accentGradient : null,
-                color: selected ? null : AppColors.surface,
+                color: selected ? AppColors.buttonBlue : AppColors.surface,
                 borderRadius: BorderRadius.circular(24),
                 border: Border.all(
                   color: selected ? Colors.transparent : AppColors.border,
                 ),
-                boxShadow: selected
-                    ? [
-                        BoxShadow(
-                          color: AppColors.violet.withValues(alpha: 0.22),
-                          blurRadius: 16,
-                          offset: const Offset(0, 6),
-                        ),
-                      ]
-                    : const [],
               ),
               child: Text(
                 label,

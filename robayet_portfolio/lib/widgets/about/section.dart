@@ -1,12 +1,10 @@
 part of '../about_section.dart';
 
 class AboutSection extends StatelessWidget {
-  final VoidCallback onContact;
   final GlobalKey educationKey;
 
   const AboutSection({
     super.key,
-    required this.onContact,
     required this.educationKey,
   });
 
@@ -29,10 +27,7 @@ class AboutSection extends StatelessWidget {
         children: [
           LayoutBuilder(builder: (context, constraints) {
             final wide = constraints.maxWidth >= 900;
-            final profile = _ProfileDetails(
-              metrics: metrics,
-              onContact: onContact,
-            );
+            final profile = _ProfileDetails(metrics: metrics);
             return wide
                 ? Row(
                     crossAxisAlignment: CrossAxisAlignment.center,

@@ -23,6 +23,18 @@ class _ProjectsSectionState extends State<ProjectsSection> {
     'State Management',
     'Provider',
     'Shopping Cart',
+    'E-Commerce',
+    'Product Catalog',
+    'Wishlist Management',
+    'Utilities',
+    'Temperature Converter',
+    'Unit Conversion',
+    'Calorie Tracking',
+    'Food Log',
+    'Nutrition',
+    'Finance',
+    'Expense Tracking',
+    'Transactions',
     'Language Learning',
     'Education',
     'Quizzes',
@@ -58,7 +70,7 @@ class _ProjectsSectionState extends State<ProjectsSection> {
       titleWidget: _ProjectsHeading(mobile: isMobile(context)),
       eyebrow: 'PORTFOLIO SHOWCASE',
       subtitle:
-          'Flutter mobile projects for language learning, random quotes, task management, shopping cart state, flashcard study, local database contacts and notes, Firebase notifications, and REST API workflows.',
+          'Flutter mobile projects for e-commerce, temperature conversion, calorie tracking, expense tracking, language learning, random quotes, task management, shopping cart state, flashcard study, local database contacts and notes, Firebase notifications, and REST API workflows.',
       child: Column(
         children: [
           Wrap(

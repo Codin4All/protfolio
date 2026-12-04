@@ -9,7 +9,6 @@ class SectionWrapper extends StatelessWidget {
   final Color? background;
   final bool eyebrowPill;
   final bool showHeadingAccent;
-  final bool gradientTitle;
   final Color? ambientGlow;
 
   const SectionWrapper({
@@ -22,7 +21,6 @@ class SectionWrapper extends StatelessWidget {
     this.background,
     this.eyebrowPill = false,
     this.showHeadingAccent = true,
-    this.gradientTitle = true,
     this.ambientGlow,
   });
 
@@ -76,7 +74,6 @@ class SectionWrapper extends StatelessWidget {
                         mobile: mobile,
                         eyebrowPill: eyebrowPill,
                         showHeadingAccent: showHeadingAccent,
-                        gradientTitle: gradientTitle,
                       ),
                       SizedBox(height: mobile ? 34 : 48),
                       child,

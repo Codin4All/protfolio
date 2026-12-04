@@ -7,7 +7,7 @@ const ownerSubtitle = 'Software Engineering Student';
 const heroIntro =
     'I build web, mobile, and embedded projects with HTML, Flutter, Kotlin, Java, Arduino, and ESP32.';
 const availabilityBadge = 'Open to opportunities';
-const profileImage = 'assets/images/profile.png';
+const profileImage = 'assets/images/profile.webp';
 
 const email = 'robayetferodosh@gmail.com';
 const phoneNumber = '01568196458';

@@ -7,13 +7,8 @@ class _GradientText extends StatelessWidget {
   const _GradientText(this.text, {required this.style});
 
   @override
-  Widget build(BuildContext context) {
-    return ShaderMask(
-      blendMode: BlendMode.srcIn,
-      shaderCallback: (bounds) => AppColors.accentGradient.createShader(bounds),
-      child: Text(text, style: style.copyWith(color: Colors.white)),
-    );
-  }
+  Widget build(BuildContext context) =>
+      Text(text, style: style.copyWith(color: AppColors.text));
 }
 
 class _TechTag extends StatelessWidget {

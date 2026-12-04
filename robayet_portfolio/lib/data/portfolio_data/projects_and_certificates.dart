@@ -140,6 +140,102 @@ const projects = [
     detailsKind: ProjectDetailsKind.providerCart,
   ),
   ProjectModel(
+    name: 'Crafty Bay E-Commerce App',
+    description:
+        'A Flutter e-commerce app featuring a home page, product categories and brands, product listings and details, wishlist management, and shopping cart and checkout UI.',
+    technologies: [
+      'Flutter',
+      'Dart',
+      'Product Catalog',
+      'Wishlist',
+      'Shopping Cart',
+      'Checkout UI',
+    ],
+    categories: [
+      'Mobile Apps',
+      'E-Commerce',
+      'Product Catalog',
+      'Wishlist Management',
+      'Shopping Cart',
+    ],
+    image: 'assets/images/WhatsApp Image 2026-12-03 at 4.13.50 PM.jpeg',
+    imageAspectRatio: 1376 / 768,
+    githubUrl:
+        'https://github.com/Codin4All/assignment-_ostad_22_E-Commerce-App-Crafty-Bay',
+    detailsKind: ProjectDetailsKind.craftyBay,
+  ),
+  ProjectModel(
+    name: 'Temperature Converter App',
+    description:
+        'A Flutter utility app that converts temperatures between Celsius and Fahrenheit, validates numeric input, and displays results to two decimal places.',
+    technologies: [
+      'Flutter',
+      'Dart',
+      'TextField Input',
+      'Dropdown Selection',
+      'Input Validation',
+      'Temperature Conversion',
+    ],
+    categories: [
+      'Mobile Apps',
+      'Utilities',
+      'Temperature Converter',
+      'Unit Conversion',
+    ],
+    image: 'assets/images/b31a1e17-84b5-4593-91e4-d0a46b7c400d.jpg',
+    imageAspectRatio: 1200 / 896,
+    githubUrl: 'https://github.com/Codin4All/livetest3',
+    detailsKind: ProjectDetailsKind.temperatureConverter,
+  ),
+  ProjectModel(
+    name: 'Calorie Tracker App',
+    description:
+        'A Flutter calorie tracking app with a 2,000 kcal daily goal, a local food log, input validation, and live total and remaining calorie summaries.',
+    technologies: [
+      'Flutter',
+      'Dart',
+      'Material Design',
+      'Food Log',
+      'Input Validation',
+      'Local State',
+    ],
+    categories: [
+      'Mobile Apps',
+      'Utilities',
+      'Calorie Tracking',
+      'Food Log',
+      'Nutrition',
+    ],
+    image: 'assets/images/WhatsApp Image 2026-12-03 at 5.03.00 PM.jpeg',
+    imageAspectRatio: 1200 / 896,
+    githubUrl: 'https://github.com/Codin4All/assignment-_ostad_19',
+    detailsKind: ProjectDetailsKind.calorieTracker,
+  ),
+  ProjectModel(
+    name: 'Personal Expense Tracker App',
+    description:
+        'A Flutter expense tracker for recording income and expenses, managing transactions, and dynamically summarizing total income, expenses, and balance with Sqflite persistence.',
+    technologies: [
+      'Flutter',
+      'Dart',
+      'Sqflite',
+      'SQLite',
+      'Transaction CRUD',
+      'Local Database',
+    ],
+    categories: [
+      'Mobile Apps',
+      'Finance',
+      'Expense Tracking',
+      'Transactions',
+      'Local Database',
+    ],
+    image: 'assets/images/WhatsApp Image 2026-12-03 at 5.20.52 PM.jpeg',
+    imageAspectRatio: 1200 / 896,
+    githubUrl: 'https://github.com/Codin4All/assignment-_ostad_20',
+    detailsKind: ProjectDetailsKind.personalExpenseTracker,
+  ),
+  ProjectModel(
     name: 'LinguaLearn - Bengali Language Learning App',
     description:
         'An interactive Flutter language learning app with daily lessons, vocabulary and grammar practice, translations, pronunciation, quizzes, and progress tracking.',

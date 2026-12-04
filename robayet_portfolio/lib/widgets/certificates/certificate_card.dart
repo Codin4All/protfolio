@@ -73,7 +73,7 @@ class _CertificateCardState extends State<_CertificateCard> {
             Text(
               certificate.issuer,
               style: const TextStyle(
-                color: AppColors.accent,
+                color: AppColors.text,
                 fontSize: 14,
                 fontWeight: FontWeight.w700,
               ),
@@ -102,7 +102,7 @@ class _CertificateCardState extends State<_CertificateCard> {
                       : Icons.badge_outlined,
                   color: certificate.credentialId.isEmpty
                       ? AppColors.muted
-                      : AppColors.accent,
+                      : AppColors.text,
                   size: 15,
                 ),
                 const SizedBox(width: 7),
@@ -115,7 +115,7 @@ class _CertificateCardState extends State<_CertificateCard> {
                     style: TextStyle(
                       color: certificate.credentialId.isEmpty
                           ? AppColors.muted
-                          : AppColors.accent,
+                          : AppColors.text,
                       fontSize: 12,
                       fontWeight: FontWeight.w600,
                     ),
@@ -126,8 +126,7 @@ class _CertificateCardState extends State<_CertificateCard> {
                   icon: const Icon(Icons.visibility_outlined, size: 16),
                   label: const Text('View Credentials'),
                   style: TextButton.styleFrom(
-                    foregroundColor:
-                        _hovered ? AppColors.accent : AppColors.text,
+                    foregroundColor: AppColors.text,
                     padding: const EdgeInsets.symmetric(horizontal: 8),
                   ),
                 ),

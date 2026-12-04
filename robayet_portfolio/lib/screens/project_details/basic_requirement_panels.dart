@@ -62,7 +62,7 @@ class _TaskManagementPanel extends StatelessWidget {
             Text(
               'TASK FIELDS',
               style: TextStyle(
-                color: AppColors.accent,
+                color: AppColors.text,
                 fontSize: 9,
                 fontWeight: FontWeight.w800,
                 letterSpacing: 1.1,

@@ -19,7 +19,7 @@ class _TechTag extends StatelessWidget {
         child: Text(
           label,
           style: TextStyle(
-            color: subtle ? AppColors.muted : const Color(0xFFC8C9D7),
+            color: subtle ? AppColors.muted : const Color(0xFFCACACA),
             fontSize: 9,
             fontWeight: FontWeight.w700,
           ),

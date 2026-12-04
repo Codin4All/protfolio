@@ -26,7 +26,7 @@ Future<void> _showCredentialDetails(
                     child: Text(
                       'Credential Details',
                       style: TextStyle(
-                        color: AppColors.accent,
+                        color: AppColors.text,
                         fontSize: 13,
                         fontWeight: FontWeight.w800,
                         letterSpacing: 1.1,

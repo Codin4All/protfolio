@@ -3,12 +3,10 @@ part of '../profile_console.dart';
 class _MetricCard extends StatelessWidget {
   final String value;
   final String label;
-  final Color color;
 
   const _MetricCard({
     required this.value,
     required this.label,
-    required this.color,
   });
 
   @override
@@ -28,7 +26,7 @@ class _MetricCard extends StatelessWidget {
             fit: BoxFit.scaleDown,
             child: Text(value,
                 style: TextStyle(
-                    color: color,
+                    color: AppColors.text,
                     fontSize: 17,
                     fontWeight: FontWeight.w900,
                     fontFamily: 'monospace')),

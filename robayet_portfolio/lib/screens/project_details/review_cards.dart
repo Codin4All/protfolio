@@ -35,7 +35,7 @@ class _ReviewCard extends StatelessWidget {
                   child: Text(
                     review.name.isEmpty ? '?' : review.name[0].toUpperCase(),
                     style: const TextStyle(
-                        color: Color(0xFFD09BFF),
+                        color: Color(0xFFADADAD),
                         fontSize: 11,
                         fontWeight: FontWeight.w800),
                   ),

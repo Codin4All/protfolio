@@ -66,24 +66,15 @@ class _ProjectFilterChip extends StatelessWidget {
               curve: Curves.easeOutCubic,
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
               decoration: BoxDecoration(
-                gradient: selected ? AppColors.accentGradient : null,
-                color:
-                    selected ? null : AppColors.surface.withValues(alpha: 0.9),
+                color: selected
+                    ? AppColors.buttonBlue
+                    : AppColors.surface.withValues(alpha: 0.9),
                 borderRadius: BorderRadius.circular(24),
                 border: Border.all(
                   color: selected
                       ? Colors.transparent
                       : AppColors.border.withValues(alpha: 0.9),
                 ),
-                boxShadow: selected
-                    ? [
-                        BoxShadow(
-                          color: AppColors.violet.withValues(alpha: 0.18),
-                          blurRadius: 16,
-                          offset: const Offset(0, 5),
-                        ),
-                      ]
-                    : const [],
               ),
               child: Row(
                 mainAxisSize: MainAxisSize.min,

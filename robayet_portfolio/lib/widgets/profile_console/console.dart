@@ -49,7 +49,7 @@ class ProfileConsole extends StatelessWidget {
                     Text(
                       'LEARNING • BUILDING',
                       style: TextStyle(
-                        color: AppColors.accent,
+                        color: AppColors.text,
                         fontSize: 10,
                         fontWeight: FontWeight.w800,
                         letterSpacing: 0.5,
@@ -91,7 +91,6 @@ class ProfileConsole extends StatelessWidget {
                         child: _MetricCard(
                           value: projects.length.toString().padLeft(2, '0'),
                           label: 'Projects',
-                          color: AppColors.accent,
                         ),
                       ),
                       SizedBox(width: gap),
@@ -100,7 +99,6 @@ class ProfileConsole extends StatelessWidget {
                         child: _MetricCard(
                           value: skillGroups.length.toString().padLeft(2, '0'),
                           label: 'Skill groups',
-                          color: AppColors.success,
                         ),
                       ),
                       SizedBox(width: gap),
@@ -109,7 +107,6 @@ class ProfileConsole extends StatelessWidget {
                         child: const _MetricCard(
                           value: 'Dhaka',
                           label: 'Based in',
-                          color: AppColors.violet,
                         ),
                       ),
                     ],

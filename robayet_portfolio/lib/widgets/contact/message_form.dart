@@ -127,7 +127,7 @@ extension _ContactMessageFormBuilder on _ContactSectionState {
 
   InputDecoration _inputDecoration(String hint) => InputDecoration(
         hintText: hint,
-        hintStyle: const TextStyle(color: Color(0xFF73768D), fontSize: 14),
+        hintStyle: const TextStyle(color: Color(0xFF777777), fontSize: 14),
         filled: true,
         fillColor: AppColors.surface2,
         contentPadding:

@@ -25,6 +25,18 @@ class _MainProjectDetails extends StatelessWidget {
     if (project.detailsKind == ProjectDetailsKind.providerCart) {
       return const _ProviderCartProjectDetailsContent();
     }
+    if (project.detailsKind == ProjectDetailsKind.craftyBay) {
+      return const _CraftyBayProjectDetailsContent();
+    }
+    if (project.detailsKind == ProjectDetailsKind.temperatureConverter) {
+      return const _TemperatureConverterProjectDetailsContent();
+    }
+    if (project.detailsKind == ProjectDetailsKind.calorieTracker) {
+      return const _CalorieTrackerProjectDetailsContent();
+    }
+    if (project.detailsKind == ProjectDetailsKind.personalExpenseTracker) {
+      return const _PersonalExpenseTrackerProjectDetailsContent();
+    }
     if (project.detailsKind == ProjectDetailsKind.languageLearning) {
       return const _LanguageLearningProjectDetailsContent();
     }
@@ -50,6 +62,187 @@ class _MainProjectDetails extends StatelessWidget {
       ],
     );
   }
+}
+
+class _PersonalExpenseTrackerProjectDetailsContent extends StatelessWidget {
+  const _PersonalExpenseTrackerProjectDetailsContent();
+
+  @override
+  Widget build(BuildContext context) => const Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _DetailPanel(
+            title: 'Project Overview',
+            icon: Icons.account_balance_wallet_rounded,
+            child: Text(
+              'A Flutter app for recording personal income and expenses, reviewing recent transactions, and tracking totals. Sqflite stores transaction data locally so it remains available after the app restarts.',
+              style: TextStyle(
+                color: AppColors.muted,
+                fontSize: 13,
+                height: 1.65,
+              ),
+            ),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Financial Dashboard',
+            icon: Icons.analytics_outlined,
+            child: _BulletList(items: [
+              'Summarize total income, total expenses, and current balance.',
+              'Show recent transactions with income and expense styling.',
+              'Refresh dashboard totals when a transaction changes.',
+            ]),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Transaction Management',
+            icon: Icons.receipt_long_outlined,
+            child: _BulletList(items: [
+              'Add and edit transactions with title, amount, category, type, and date.',
+              'Validate required fields and positive numeric amounts.',
+              'Review transaction details and confirm before deleting.',
+            ]),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Local Database',
+            icon: Icons.storage_rounded,
+            child: _BulletList(items: [
+              'Persist transactions in the local expense_tracker.db database.',
+              'Store records in the transactions table using Sqflite.',
+              'Keep saved transactions after closing and reopening the app.',
+            ]),
+          ),
+        ],
+      );
+}
+
+class _CalorieTrackerProjectDetailsContent extends StatelessWidget {
+  const _CalorieTrackerProjectDetailsContent();
+
+  @override
+  Widget build(BuildContext context) => const Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _DetailPanel(
+            title: 'Project Overview',
+            icon: Icons.local_fire_department_rounded,
+            child: Text(
+              'A simple Flutter calorie tracker that keeps food entries in a local in-memory list and summarizes daily intake against a 2,000 kcal goal. The list resets when the app restarts.',
+              style: TextStyle(
+                color: AppColors.muted,
+                fontSize: 13,
+                height: 1.65,
+              ),
+            ),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Daily Calorie Summary',
+            icon: Icons.donut_small_rounded,
+            child: _BulletList(items: [
+              'Show total calories consumed and the 2,000 kcal daily goal.',
+              'Calculate remaining calories from the current total and goal.',
+              'Update all summary values when a food entry changes.',
+            ]),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Food Log & Validation',
+            icon: Icons.restaurant_menu_rounded,
+            child: _BulletList(items: [
+              'Add food with a name and a positive calorie amount.',
+              'List food entries with their calorie amounts and a delete action.',
+              'Require both fields and reject invalid or non positive values.',
+            ]),
+          ),
+        ],
+      );
+}
+
+class _TemperatureConverterProjectDetailsContent extends StatelessWidget {
+  const _TemperatureConverterProjectDetailsContent();
+
+  @override
+  Widget build(BuildContext context) => const Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _DetailPanel(
+            title: 'Project Overview',
+            icon: Icons.thermostat_rounded,
+            child: Text(
+              'A focused Flutter utility for converting a numeric temperature between Celsius and Fahrenheit. The app calculates locally and does not require a database.',
+              style: TextStyle(
+                color: AppColors.muted,
+                fontSize: 13,
+                height: 1.65,
+              ),
+            ),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Conversion Options',
+            icon: Icons.swap_horiz_rounded,
+            child: _BulletList(items: [
+              'Convert Celsius to Fahrenheit: F = (C × 9/5) + 32.',
+              'Convert Fahrenheit to Celsius: C = (F − 32) × 5/9.',
+              'Choose the conversion direction from a dropdown.',
+            ]),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Input & Result Handling',
+            icon: Icons.rule_rounded,
+            child: _BulletList(items: [
+              'Read the temperature from a text field.',
+              'Show an error for empty or non numeric input.',
+              'Display the converted value to two decimal places.',
+            ]),
+          ),
+        ],
+      );
+}
+
+class _CraftyBayProjectDetailsContent extends StatelessWidget {
+  const _CraftyBayProjectDetailsContent();
+
+  @override
+  Widget build(BuildContext context) => const Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _DetailPanel(
+            title: 'Project Overview',
+            icon: Icons.storefront_rounded,
+            child: Text(
+              'Crafty Bay is a Flutter e-commerce app project focused on the core shopping experience, from browsing products to managing a wishlist and cart.',
+              style: TextStyle(
+                color: AppColors.muted,
+                fontSize: 13,
+                height: 1.65,
+              ),
+            ),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Browse Products',
+            icon: Icons.category_outlined,
+            child: _BulletList(items: [
+              'Explore the home page, product categories, and brands.',
+              'Browse product listings and open product details.',
+            ]),
+          ),
+          SizedBox(height: 16),
+          _DetailPanel(
+            title: 'Wishlist & Shopping Cart',
+            icon: Icons.shopping_bag_outlined,
+            child: _BulletList(items: [
+              'Save products in a wishlist for later.',
+              'Review cart items and quantities in the shopping cart.',
+              'Present the checkout flow through its app UI.',
+            ]),
+          ),
+        ],
+      );
 }
 
 class _RandomQuoteProjectDetailsContent extends StatelessWidget {

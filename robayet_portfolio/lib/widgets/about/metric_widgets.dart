@@ -48,20 +48,14 @@ class _MetricValue extends StatelessWidget {
   const _MetricValue(this.value);
 
   @override
-  Widget build(BuildContext context) {
-    return ShaderMask(
-      blendMode: BlendMode.srcIn,
-      shaderCallback: AppColors.accentGradient.createShader,
-      child: Text(
+  Widget build(BuildContext context) => Text(
         value,
         style: const TextStyle(
-          color: Colors.white,
+          color: AppColors.text,
           fontSize: 23,
           fontWeight: FontWeight.w900,
         ),
-      ),
-    );
-  }
+      );
 }
 
 class _GradientText extends StatelessWidget {
@@ -70,11 +64,8 @@ class _GradientText extends StatelessWidget {
   const _GradientText(this.text, {required this.style});
 
   @override
-  Widget build(BuildContext context) => ShaderMask(
-        blendMode: BlendMode.srcIn,
-        shaderCallback: AppColors.accentGradient.createShader,
-        child: Text(text, style: style.copyWith(color: Colors.white)),
-      );
+  Widget build(BuildContext context) =>
+      Text(text, style: style.copyWith(color: AppColors.text));
 }
 
 class _MetricData {

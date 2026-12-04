@@ -39,21 +39,14 @@ class Navbar extends StatelessWidget implements PreferredSizeWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Container(
-                        padding: const EdgeInsets.all(2),
-                        decoration: BoxDecoration(
-                          gradient: AppColors.accentGradient,
-                          borderRadius: BorderRadius.circular(14),
-                        ),
-                        child: ClipRRect(
-                          borderRadius: BorderRadius.circular(12),
-                          child: Image.asset(
-                            profileImage,
-                            width: 42,
-                            height: 42,
-                            fit: BoxFit.cover,
-                            semanticLabel: 'Portrait of $ownerName',
-                          ),
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(12),
+                        child: Image.asset(
+                          profileImage,
+                          width: 46,
+                          height: 46,
+                          fit: BoxFit.cover,
+                          semanticLabel: 'Portrait of $ownerName',
                         ),
                       ),
                       const SizedBox(width: 12),
@@ -77,7 +70,7 @@ class Navbar extends StatelessWidget implements PreferredSizeWidget {
                               '$ownerTitle | $ownerSubtitle',
                               style: const TextStyle(
                                 fontSize: 12,
-                                color: AppColors.accent,
+                                color: AppColors.text,
                                 fontWeight: FontWeight.w600,
                               ),
                             ),

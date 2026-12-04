@@ -47,7 +47,7 @@ class _ConsoleBar extends StatelessWidget {
                 Text(
                   'AVAILABLE',
                   style: TextStyle(
-                    color: AppColors.success,
+                    color: AppColors.muted,
                     fontFamily: 'monospace',
                     fontWeight: FontWeight.w800,
                     fontSize: 9,

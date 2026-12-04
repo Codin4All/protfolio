@@ -1,9 +1,7 @@
 part of '../footer.dart';
 
 class Footer extends StatelessWidget {
-  final ValueChanged<int> onSelect;
-
-  const Footer({super.key, required this.onSelect});
+  const Footer({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -34,8 +32,6 @@ class Footer extends StatelessWidget {
                         children: [
                           _BrandColumn(),
                           const SizedBox(height: 34),
-                          _QuickNavigation(onSelect: onSelect),
-                          const SizedBox(height: 30),
                           const _DirectContact(),
                         ],
                       );
@@ -44,12 +40,7 @@ class Footer extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         const Expanded(flex: 5, child: _BrandColumn()),
-                        const SizedBox(width: 48),
-                        Expanded(
-                          flex: 3,
-                          child: _QuickNavigation(onSelect: onSelect),
-                        ),
-                        const SizedBox(width: 40),
+                        const SizedBox(width: 88),
                         const Expanded(flex: 4, child: _DirectContact()),
                       ],
                     );

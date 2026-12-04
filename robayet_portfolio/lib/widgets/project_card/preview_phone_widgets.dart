@@ -34,7 +34,7 @@ class _PhoneTaskCard extends StatelessWidget {
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
-                      color: Color(0xFF272C35),
+                      color: Color(0xFF2C2C2C),
                       fontSize: 4.8,
                       height: 1.1,
                       fontWeight: FontWeight.w800,
@@ -43,7 +43,7 @@ class _PhoneTaskCard extends StatelessWidget {
                   const SizedBox(height: 3),
                   const Text(
                     'Due today',
-                    style: TextStyle(color: Color(0xFF858C99), fontSize: 4),
+                    style: TextStyle(color: Color(0xFF8B8B8B), fontSize: 4),
                   ),
                 ],
               ),

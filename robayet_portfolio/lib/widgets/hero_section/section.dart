@@ -2,9 +2,7 @@ part of '../hero_section.dart';
 
 class HeroSection extends StatelessWidget {
   final VoidCallback onProjects;
-  final VoidCallback onContact;
-  const HeroSection(
-      {super.key, required this.onProjects, required this.onContact});
+  const HeroSection({super.key, required this.onProjects});
 
   @override
   Widget build(BuildContext context) {
@@ -25,8 +23,7 @@ class HeroSection extends StatelessWidget {
             constraints: const BoxConstraints(maxWidth: 1528),
             child: LayoutBuilder(builder: (context, constraints) {
               final wide = constraints.maxWidth >= 1080;
-              final text = _HeroText(
-                  onProjects: onProjects, onContact: onContact, wide: wide);
+              final text = _HeroText(onProjects: onProjects, wide: wide);
               return Padding(
                 padding: EdgeInsets.fromLTRB(
                   constraints.maxWidth < 600 ? 22 : 36,

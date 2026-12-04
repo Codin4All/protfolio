@@ -8,32 +8,18 @@ class _IdentityCard extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(18),
       decoration: BoxDecoration(
-        color: AppColors.accent.withValues(alpha: 0.025),
         border: Border(bottom: BorderSide(color: AppColors.border)),
       ),
       child: Row(
         children: [
-          Container(
-            padding: const EdgeInsets.all(2),
-            decoration: BoxDecoration(
-              gradient: AppColors.accentGradient,
-              borderRadius: BorderRadius.circular(16),
-              boxShadow: [
-                BoxShadow(
-                  color: AppColors.violet.withValues(alpha: 0.3),
-                  blurRadius: 16,
-                ),
-              ],
-            ),
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(14),
-              child: Image.asset(
-                profileImage,
-                width: 68,
-                height: 68,
-                fit: BoxFit.cover,
-                semanticLabel: 'Portrait of $ownerName',
-              ),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(14),
+            child: Image.asset(
+              profileImage,
+              width: 72,
+              height: 72,
+              fit: BoxFit.cover,
+              semanticLabel: 'Portrait of $ownerName',
             ),
           ),
           const SizedBox(width: 14),
@@ -82,7 +68,7 @@ class _IdentityCard extends StatelessWidget {
             child: const Text(
               'CSE • BUBT',
               style: TextStyle(
-                color: AppColors.accent,
+                color: AppColors.text,
                 fontSize: 9,
                 fontWeight: FontWeight.w800,
               ),

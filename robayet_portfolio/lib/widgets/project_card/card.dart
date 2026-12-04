@@ -147,7 +147,7 @@ class _ProjectCardState extends State<ProjectCard> {
                           TextButton.icon(
                             onPressed: () => openLink(project.liveUrl),
                             style: TextButton.styleFrom(
-                              foregroundColor: AppColors.accent,
+                              foregroundColor: AppColors.text,
                               padding:
                                   const EdgeInsets.symmetric(horizontal: 5),
                               visualDensity: VisualDensity.compact,
@@ -165,7 +165,7 @@ class _ProjectCardState extends State<ProjectCard> {
                             onPressed: () =>
                                 _openProjectDetails(context, project),
                             style: TextButton.styleFrom(
-                              foregroundColor: AppColors.violet,
+                              foregroundColor: AppColors.text,
                               padding:
                                   const EdgeInsets.symmetric(horizontal: 3),
                               visualDensity: VisualDensity.compact,

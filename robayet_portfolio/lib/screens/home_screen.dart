@@ -24,6 +24,15 @@ class _HomeScreenState extends State<HomeScreen> {
   final _keys = List.generate(navItems.length, (_) => GlobalKey());
   final _educationKey = GlobalKey();
   final _scrollController = ScrollController();
+  var _profileImagePrecacheStarted = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_profileImagePrecacheStarted) return;
+    _profileImagePrecacheStarted = true;
+    precacheImage(const AssetImage(profileImage), context);
+  }
 
   void _scrollTo(int navIndex) {
     if (navIndex < 0 || navIndex >= navItems.length) return;
@@ -46,10 +55,8 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     final sections = <Widget>[
-      HeroSection(
-          onProjects: () => _scrollTo(3), onContact: () => _scrollTo(6)),
+      HeroSection(onProjects: () => _scrollTo(3)),
       AboutSection(
-        onContact: () => _scrollTo(6),
         educationKey: _educationKey,
       ),
       const SkillsSection(),
@@ -68,7 +75,7 @@ class _HomeScreenState extends State<HomeScreen> {
           child: Column(children: [
             for (var i = 0; i < sections.length; i++)
               KeyedSubtree(key: _keys[i], child: sections[i]),
-            Footer(onSelect: _scrollTo),
+            const Footer(),
           ]),
         ),
       ),

@@ -80,7 +80,7 @@ class _SkillCardState extends State<_SkillCard> {
                 skill.symbol,
                 maxLines: 1,
                 style: TextStyle(
-                  color: _symbolColor,
+                  color: AppColors.text,
                   fontSize: skill.symbol.length > 2 ? 10 : 20,
                   fontWeight: FontWeight.w900,
                   fontFamily: skill.symbol == '☕' ? null : 'monospace',
@@ -112,7 +112,7 @@ class _SkillCardState extends State<_SkillCard> {
               child: Text(
                 levelLabel,
                 style: TextStyle(
-                  color: _levelColor,
+                  color: AppColors.muted,
                   fontSize: 9,
                   fontWeight: FontWeight.w800,
                 ),

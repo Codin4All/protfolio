@@ -31,7 +31,7 @@ class NavDrawer extends StatelessWidget {
                         style: const TextStyle(fontWeight: FontWeight.w800)),
                     Text(ownerTitle,
                         style: const TextStyle(
-                            color: AppColors.accent, fontSize: 12)),
+                            color: AppColors.text, fontSize: 12)),
                   ],
                 ),
               ]),

@@ -52,7 +52,7 @@ class _ProcessRootControl extends StatelessWidget {
                 Text(
                   veryNarrow ? 'ROOT' : 'ROOT:',
                   style: TextStyle(
-                    color: AppColors.accent,
+                    color: AppColors.text,
                     fontSize: compact ? 11 : 12,
                     fontWeight: FontWeight.w900,
                     letterSpacing: 0.8,

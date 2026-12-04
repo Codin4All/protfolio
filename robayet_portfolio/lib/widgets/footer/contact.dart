@@ -7,7 +7,7 @@ class _DirectContact extends StatelessWidget {
   Widget build(BuildContext context) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const _FooterHeading('DIRECT CONTACT', color: AppColors.violet),
+          const _FooterHeading('DIRECT CONTACT'),
           const SizedBox(height: 14),
           _FooterContactItem(
             icon: Icons.mail_rounded,
@@ -38,15 +38,14 @@ class _DirectContact extends StatelessWidget {
 
 class _FooterHeading extends StatelessWidget {
   final String label;
-  final Color color;
 
-  const _FooterHeading(this.label, {required this.color});
+  const _FooterHeading(this.label);
 
   @override
   Widget build(BuildContext context) => Text(
         label,
         style: TextStyle(
-          color: color,
+          color: AppColors.text,
           fontSize: 13,
           fontWeight: FontWeight.w800,
           letterSpacing: 1.3,

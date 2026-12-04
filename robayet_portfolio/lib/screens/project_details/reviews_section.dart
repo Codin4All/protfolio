@@ -46,7 +46,7 @@ class _ReviewsSection extends StatelessWidget {
                       child: Text(
                         '${reviews.length} ${reviews.length == 1 ? 'Review' : 'Reviews'}',
                         style: const TextStyle(
-                          color: Color(0xFFD09BFF),
+                          color: Color(0xFFADADAD),
                           fontSize: 9,
                           fontWeight: FontWeight.w800,
                         ),

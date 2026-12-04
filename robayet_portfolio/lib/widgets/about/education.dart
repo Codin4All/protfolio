@@ -51,25 +51,21 @@ class _EducationHeading extends StatelessWidget {
             'ACADEMIC BACKGROUND',
             textAlign: TextAlign.center,
             style: TextStyle(
-              color: AppColors.accent,
+              color: AppColors.text,
               fontSize: 12,
               fontWeight: FontWeight.w800,
               letterSpacing: 1.6,
             ),
           ),
           const SizedBox(height: 8),
-          ShaderMask(
-            blendMode: BlendMode.srcIn,
-            shaderCallback: AppColors.accentGradient.createShader,
-            child: const Text(
-              'Education',
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                color: Colors.white,
-                fontSize: 36,
-                fontWeight: FontWeight.w900,
-                letterSpacing: -0.8,
-              ),
+          const Text(
+            'Education',
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: AppColors.text,
+              fontSize: 36,
+              fontWeight: FontWeight.w900,
+              letterSpacing: -0.8,
             ),
           ),
         ],
@@ -126,7 +122,7 @@ class _EducationCard extends StatelessWidget {
                     Text(
                       entry.period,
                       style: const TextStyle(
-                        color: AppColors.accent,
+                        color: AppColors.text,
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
                       ),

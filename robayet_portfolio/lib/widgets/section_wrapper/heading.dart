@@ -8,7 +8,6 @@ class _SectionHeading extends StatelessWidget {
   final bool mobile;
   final bool eyebrowPill;
   final bool showHeadingAccent;
-  final bool gradientTitle;
 
   const _SectionHeading({
     required this.title,
@@ -18,7 +17,6 @@ class _SectionHeading extends StatelessWidget {
     required this.mobile,
     required this.eyebrowPill,
     required this.showHeadingAccent,
-    required this.gradientTitle,
   });
 
   @override
@@ -56,7 +54,7 @@ class _SectionHeading extends StatelessWidget {
                 Text(
                   eyebrow,
                   style: const TextStyle(
-                    color: AppColors.accent,
+                    color: AppColors.text,
                     fontSize: 12,
                     fontWeight: FontWeight.w800,
                     letterSpacing: 0.45,
@@ -70,30 +68,21 @@ class _SectionHeading extends StatelessWidget {
             eyebrow,
             textAlign: TextAlign.center,
             style: const TextStyle(
-              color: AppColors.accent,
+              color: AppColors.text,
               fontSize: 13,
               fontWeight: FontWeight.w800,
               letterSpacing: 1.6,
             ),
           ),
         const SizedBox(height: 10),
-        if (titleWidget != null)
-          titleWidget!
-        else if (gradientTitle)
-          ShaderMask(
-            blendMode: BlendMode.srcIn,
-            shaderCallback: AppColors.accentGradient.createShader,
-            child: _headingText(),
-          )
-        else
-          _headingText(),
+        if (titleWidget != null) titleWidget! else _headingText(),
         const SizedBox(height: 13),
         if (showHeadingAccent)
           Container(
             width: 100,
             height: 4,
             decoration: BoxDecoration(
-              gradient: AppColors.accentGradient,
+              color: AppColors.buttonBlue,
               borderRadius: BorderRadius.circular(4),
             ),
           ),

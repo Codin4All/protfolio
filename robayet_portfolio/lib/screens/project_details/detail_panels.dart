@@ -77,7 +77,7 @@ class _ChallengeSolutionCard extends StatelessWidget {
                 Text(
                   title,
                   style: TextStyle(
-                      color: color, fontSize: 12, fontWeight: FontWeight.w800),
+                      color: AppColors.text, fontSize: 12, fontWeight: FontWeight.w800),
                 ),
               ],
             ),
@@ -112,7 +112,7 @@ class _ChipList extends StatelessWidget {
               child: Text(
                 item,
                 style: const TextStyle(
-                  color: Color(0xFFC7C7D5),
+                  color: Color(0xFFC8C8C8),
                   fontSize: 9,
                   fontWeight: FontWeight.w700,
                 ),

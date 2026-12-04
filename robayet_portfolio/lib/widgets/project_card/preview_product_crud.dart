@@ -112,7 +112,7 @@ class _ProductListMock extends StatelessWidget {
                   child: const Text(
                     '7 PRODUCTS',
                     style: TextStyle(
-                      color: AppColors.accent,
+                      color: AppColors.text,
                       fontSize: 4.5,
                       fontWeight: FontWeight.w900,
                     ),
@@ -256,7 +256,7 @@ class _ProductEditPhoneMock extends StatelessWidget {
                     children: [
                       Text('9:41',
                           style: TextStyle(
-                              color: Color(0xFF252536),
+                              color: Color(0xFF262626),
                               fontSize: 4.5,
                               fontWeight: FontWeight.w800)),
                       Spacer(),
@@ -277,7 +277,7 @@ class _ProductEditPhoneMock extends StatelessWidget {
                           'Edit Product',
                           textAlign: TextAlign.center,
                           style: TextStyle(
-                              color: Color(0xFF252536),
+                              color: Color(0xFF262626),
                               fontSize: 6,
                               fontWeight: FontWeight.w800),
                         ),
@@ -317,10 +317,10 @@ class _ProductEditPhoneMock extends StatelessWidget {
                         Expanded(
                             child: Text('Total Price',
                                 style: TextStyle(
-                                    color: Color(0xFF464458), fontSize: 4.5))),
+                                    color: Color(0xFF464646), fontSize: 4.5))),
                         Text('৳280000',
                             style: TextStyle(
-                                color: Color(0xFF242238),
+                                color: Color(0xFF242424),
                                 fontSize: 4.5,
                                 fontWeight: FontWeight.w800)),
                       ],
@@ -337,7 +337,7 @@ class _ProductEditPhoneMock extends StatelessWidget {
                     ),
                     child: const Text('Save Changes',
                         style: TextStyle(
-                            color: Color(0xFF514E6B),
+                            color: Color(0xFF515151),
                             fontSize: 4.5,
                             fontWeight: FontWeight.w700)),
                   ),
@@ -368,14 +368,14 @@ class _ProductFormField extends StatelessWidget {
           children: [
             Text(label,
                 style:
-                    const TextStyle(color: Color(0xFF747180), fontSize: 3.6)),
+                    const TextStyle(color: Color(0xFF737373), fontSize: 3.6)),
             const SizedBox(height: 1),
             Text(
               value,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                  color: Color(0xFF282637),
+                  color: Color(0xFF282828),
                   fontSize: 4.6,
                   fontWeight: FontWeight.w600),
             ),

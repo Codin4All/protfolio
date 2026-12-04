@@ -283,7 +283,7 @@ class _PreviewBadge extends StatelessWidget {
                 Text(
                   label,
                   style: TextStyle(
-                    color: color,
+                    color: AppColors.text,
                     fontSize: 9,
                     fontWeight: FontWeight.w800,
                   ),
@@ -391,7 +391,7 @@ class _ProviderCartPreview extends StatelessWidget {
                             child: const Text(
                               '6 ITEMS',
                               style: TextStyle(
-                                color: AppColors.accent,
+                                color: AppColors.text,
                                 fontSize: 5,
                                 fontWeight: FontWeight.w800,
                               ),
@@ -477,7 +477,7 @@ class _ProviderCartPreview extends StatelessWidget {
                             child: Text(
                               'My Cart',
                               style: TextStyle(
-                                color: Color(0xFF20263A),
+                                color: Color(0xFF262626),
                                 fontSize: 8,
                                 fontWeight: FontWeight.w800,
                               ),
@@ -526,7 +526,7 @@ class _ProviderCartPreview extends StatelessWidget {
                           'TOTAL  ৳9,900',
                           textAlign: TextAlign.center,
                           style: TextStyle(
-                            color: AppColors.violet,
+                            color: AppColors.text,
                             fontSize: 6,
                             fontWeight: FontWeight.w900,
                           ),
@@ -618,14 +618,14 @@ class _ProviderCartMiniItem extends StatelessWidget {
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(
-                  color: Color(0xFF30364A),
+                  color: Color(0xFF363636),
                   fontSize: 5.5,
                   fontWeight: FontWeight.w600),
             ),
           ),
           Text('×$quantity',
               style: const TextStyle(
-                  color: Color(0xFF687087),
+                  color: Color(0xFF707070),
                   fontSize: 5.5,
                   fontWeight: FontWeight.w700)),
         ],
@@ -646,11 +646,11 @@ class _ProviderCartMiniTotal extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(
-                    color: Color(0xFF697084), fontSize: 5)),
+                    color: Color(0xFF707070), fontSize: 5)),
           ),
           Text(value,
               style: const TextStyle(
-                  color: Color(0xFF30364A),
+                  color: Color(0xFF363636),
                   fontSize: 5,
                   fontWeight: FontWeight.w700)),
         ],
@@ -723,7 +723,7 @@ class _LanguageLearningPreview extends StatelessWidget {
                             const Text(
                               '4 of 6 lessons complete',
                               style: TextStyle(
-                                color: Color(0xFFDCD6FF),
+                                color: Color(0xFFDADADA),
                                 fontSize: 5.5,
                               ),
                             ),
@@ -827,7 +827,7 @@ class _LanguageLearningPreview extends StatelessWidget {
                           Text(
                             'Quiz Practice',
                             style: TextStyle(
-                              color: Color(0xFF24283A),
+                              color: Color(0xFF282828),
                               fontSize: 7,
                               fontWeight: FontWeight.w800,
                             ),
@@ -837,12 +837,12 @@ class _LanguageLearningPreview extends StatelessWidget {
                       const SizedBox(height: 7),
                       const Text('Question 3 of 5',
                           style: TextStyle(
-                              color: Color(0xFF858A9A), fontSize: 5.5)),
+                              color: Color(0xFF8A8A8A), fontSize: 5.5)),
                       const SizedBox(height: 4),
                       const Text(
                         'Past Simple',
                         style: TextStyle(
-                          color: Color(0xFF24283A),
+                          color: Color(0xFF282828),
                           fontSize: 9,
                           fontWeight: FontWeight.w800,
                         ),
@@ -851,7 +851,7 @@ class _LanguageLearningPreview extends StatelessWidget {
                       const Text('Choose the correct translation',
                           maxLines: 2,
                           style: TextStyle(
-                              color: Color(0xFF73798D), fontSize: 5)),
+                              color: Color(0xFF797979), fontSize: 5)),
                       const SizedBox(height: 5),
                       const _LanguageAnswerOption(label: 'আমি বইটি পড়েছিলাম'),
                       const SizedBox(height: 3),
@@ -910,7 +910,7 @@ class _LanguageCategoryChip extends StatelessWidget {
         child: Text(
           label,
           style: TextStyle(
-            color: selected ? const Color(0xFFD6C9FF) : AppColors.muted,
+            color: selected ? const Color(0xFFD0D0D0) : AppColors.muted,
             fontSize: 5,
             fontWeight: FontWeight.w700,
           ),
@@ -1006,7 +1006,7 @@ class _LanguageAnswerOption extends StatelessWidget {
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           style: TextStyle(
-            color: selected ? AppColors.violet : const Color(0xFF555B70),
+            color: AppColors.text,
             fontSize: 5,
             fontWeight: FontWeight.w600,
           ),

@@ -39,7 +39,7 @@ class _PageTopBar extends StatelessWidget {
           const Text(
             'Mobile App',
             style: TextStyle(
-              color: AppColors.accent,
+              color: AppColors.text,
               fontSize: 11,
               fontWeight: FontWeight.w800,
             ),

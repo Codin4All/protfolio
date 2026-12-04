@@ -6,6 +6,10 @@ enum ProjectDetailsKind {
   notes,
   flashcards,
   providerCart,
+  craftyBay,
+  temperatureConverter,
+  calorieTracker,
+  personalExpenseTracker,
   languageLearning,
   randomQuotes,
 }

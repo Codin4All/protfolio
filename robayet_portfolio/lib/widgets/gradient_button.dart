@@ -33,12 +33,12 @@ class _GradientButtonState extends State<GradientButton> {
         curve: Curves.easeOutCubic,
         child: DecoratedBox(
           decoration: BoxDecoration(
-            gradient: AppColors.accentGradient,
+            gradient: AppColors.buttonGradient,
             borderRadius: BorderRadius.circular(40),
             boxShadow: [
               BoxShadow(
-                color:
-                    AppColors.violet.withValues(alpha: _hovered ? 0.32 : 0.2),
+                color: AppColors.buttonBlue.withValues(
+                    alpha: _hovered ? 0.32 : 0.2),
                 blurRadius: _hovered ? 30 : 24,
                 offset: const Offset(0, 8),
               ),

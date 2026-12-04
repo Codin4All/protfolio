@@ -17,7 +17,7 @@ class _ExampleMessage extends StatelessWidget {
           children: [
             Text('EXAMPLE PUSH',
                 style: TextStyle(
-                    color: AppColors.accent,
+                    color: AppColors.text,
                     fontSize: 8,
                     fontWeight: FontWeight.w800,
                     letterSpacing: 0.8)),
@@ -67,7 +67,7 @@ class _NotificationSteps extends StatelessWidget {
                     child: Text(
                       '${index + 1}',
                       style: const TextStyle(
-                        color: Color(0xFFD39AFF),
+                        color: Color(0xFFADADAD),
                         fontSize: 9,
                         fontWeight: FontWeight.w800,
                       ),
@@ -132,7 +132,7 @@ class _LifecycleList extends StatelessWidget {
                           TextSpan(
                             text: '${item.$1}: ',
                             style: TextStyle(
-                              color: item.$4,
+                              color: AppColors.text,
                               fontWeight: FontWeight.w800,
                             ),
                           ),

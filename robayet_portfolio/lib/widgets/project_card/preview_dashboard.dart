@@ -74,7 +74,7 @@ class _TaskDashboard extends StatelessWidget {
                   child: const Text(
                     '4 TOTAL',
                     style: TextStyle(
-                      color: AppColors.accent,
+                      color: AppColors.text,
                       fontSize: 5,
                       fontWeight: FontWeight.w800,
                     ),

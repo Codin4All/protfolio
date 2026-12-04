@@ -2,12 +2,10 @@ part of '../hero_section.dart';
 
 class _HeroText extends StatelessWidget {
   final VoidCallback onProjects;
-  final VoidCallback onContact;
   final bool wide;
 
   const _HeroText({
     required this.onProjects,
-    required this.onContact,
     required this.wide,
   });
 
@@ -44,7 +42,7 @@ class _HeroText extends StatelessWidget {
               Text(
                 availabilityBadge.toUpperCase(),
                 style: const TextStyle(
-                  color: AppColors.success,
+                  color: AppColors.muted,
                   fontSize: 11,
                   fontWeight: FontWeight.w800,
                   letterSpacing: 0.5,
@@ -58,7 +56,7 @@ class _HeroText extends StatelessWidget {
         const Text(
           '<HELLO WORLD, I AM />',
           style: TextStyle(
-            color: AppColors.accent,
+            color: AppColors.text,
             fontFamily: 'monospace',
             fontWeight: FontWeight.w800,
             fontSize: 14,
@@ -116,26 +114,11 @@ class _HeroText extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 26),
-        Wrap(spacing: 13, runSpacing: 12, children: [
-          GradientButton(
-            label: 'Explore Featured Work',
-            icon: Icons.arrow_downward_rounded,
-            onPressed: onProjects,
-          ),
-          OutlinedButton.icon(
-            onPressed: onContact,
-            icon: const Icon(Icons.rocket_launch_rounded, size: 17),
-            label: const Text('Hire Me'),
-            style: OutlinedButton.styleFrom(
-              foregroundColor: AppColors.text,
-              side: const BorderSide(color: AppColors.border),
-              minimumSize: const Size(48, 54),
-              padding: const EdgeInsets.symmetric(horizontal: 22),
-              shape: const StadiumBorder(),
-              textStyle: const TextStyle(fontWeight: FontWeight.w700),
-            ),
-          ),
-        ]),
+        GradientButton(
+          label: 'Explore Featured Work',
+          icon: Icons.arrow_downward_rounded,
+          onPressed: onProjects,
+        ),
         const SizedBox(height: 27),
         Wrap(
           crossAxisAlignment: WrapCrossAlignment.center,

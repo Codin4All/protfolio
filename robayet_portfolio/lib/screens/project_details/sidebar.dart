@@ -48,7 +48,7 @@ class _ProjectSidebar extends StatelessWidget {
                     icon: const Icon(Icons.open_in_new_rounded, size: 15),
                     label: const Text('CodeAlpha Assignment'),
                     style: OutlinedButton.styleFrom(
-                      foregroundColor: AppColors.accent,
+                      foregroundColor: AppColors.text,
                       side: BorderSide(
                           color: AppColors.accent.withValues(alpha: 0.28)),
                       minimumSize: const Size.fromHeight(40),
@@ -86,7 +86,7 @@ class _ProjectSidebar extends StatelessWidget {
                     icon: const Icon(Icons.design_services_outlined, size: 15),
                     label: const Text('Open Figma Design'),
                     style: OutlinedButton.styleFrom(
-                      foregroundColor: AppColors.accent,
+                      foregroundColor: AppColors.text,
                       side: BorderSide(
                           color: AppColors.accent.withValues(alpha: 0.28)),
                       minimumSize: const Size.fromHeight(40),
@@ -158,6 +158,48 @@ class _ProjectSidebar extends StatelessWidget {
                 'Recalculate cart count, discount, and final total automatically.',
               ]),
             )
+          else if (project.detailsKind == ProjectDetailsKind.craftyBay)
+            const _DetailPanel(
+              title: 'Shopping Workflow',
+              icon: Icons.account_tree_outlined,
+              child: _BulletList(items: [
+                'Browse categories, brands, and product listings.',
+                'Open product details and save products to the wishlist.',
+                'Review cart items and continue to the checkout UI.',
+              ]),
+            )
+          else if (project.detailsKind ==
+              ProjectDetailsKind.temperatureConverter)
+            const _DetailPanel(
+              title: 'Conversion Workflow',
+              icon: Icons.account_tree_outlined,
+              child: _BulletList(items: [
+                'Enter a temperature and choose a conversion direction.',
+                'Validate the input before calculating.',
+                'Show the converted value with two decimal places.',
+              ]),
+            )
+          else if (project.detailsKind == ProjectDetailsKind.calorieTracker)
+            const _DetailPanel(
+              title: 'Food Tracking Workflow',
+              icon: Icons.account_tree_outlined,
+              child: _BulletList(items: [
+                'Add a food name and positive calorie amount.',
+                'Update total and remaining calories when an item is added.',
+                'Recalculate the summary when a food item is deleted.',
+              ]),
+            )
+          else if (project.detailsKind ==
+              ProjectDetailsKind.personalExpenseTracker)
+            const _DetailPanel(
+              title: 'Transaction Workflow',
+              icon: Icons.account_tree_outlined,
+              child: _BulletList(items: [
+                'Record income and expense transactions with date and category.',
+                'Edit or delete saved transactions from their details.',
+                'Update income, expense, and balance totals after each change.',
+              ]),
+            )
           else if (project.detailsKind == ProjectDetailsKind.languageLearning)
             const _DetailPanel(
               title: 'Learning Workflow',
@@ -193,6 +235,10 @@ class _ProjectSidebar extends StatelessWidget {
               ProjectDetailsKind.notes => 'Local Storage',
               ProjectDetailsKind.flashcards => 'Study Workflow',
               ProjectDetailsKind.providerCart => 'Provider State Management',
+              ProjectDetailsKind.craftyBay => 'E-Commerce Experience',
+              ProjectDetailsKind.temperatureConverter => 'Conversion Logic',
+              ProjectDetailsKind.calorieTracker => 'Daily Calorie Tracking',
+              ProjectDetailsKind.personalExpenseTracker => 'Sqflite Storage',
               ProjectDetailsKind.languageLearning => 'Learning Data',
               ProjectDetailsKind.randomQuotes => 'Quote Experience',
               ProjectDetailsKind.firebaseNotifications => 'Assignment Focus',
@@ -212,12 +258,20 @@ class _ProjectSidebar extends StatelessWidget {
                   'Keep each card’s question and answer together, provide a clear answer reveal, and let learners move through the set or customize it with card management.',
                 ProjectDetailsKind.providerCart =>
                   'Keep product and cart state local with Provider and ChangeNotifier. Update the AppBar count, item quantities, discount, and final total from the shared cart state without using setState for cart changes.',
+                ProjectDetailsKind.craftyBay =>
+                  'Build a clear product discovery flow across the home page, categories, brands, listings, and product details, then carry selected products into the wishlist and shopping cart.',
+                ProjectDetailsKind.temperatureConverter =>
+                  'Apply F = (C × 9/5) + 32 for Celsius to Fahrenheit and C = (F − 32) × 5/9 for Fahrenheit to Celsius. Validate input and format the result to two decimal places.',
                 ProjectDetailsKind.languageLearning =>
                   'Save lesson and progress data locally or synchronize it through Firebase. Keep the daily learning flow, quiz results, and progress view clear and easy to follow.',
                 ProjectDetailsKind.randomQuotes =>
                   'Choose a quote on app launch and provide a New Quote action to select another. Keep each quote paired with its author and make the text comfortable to read.',
                 ProjectDetailsKind.firebaseNotifications =>
                   'Implement the full notification lifecycle: FCM in the background, local alerts in the foreground, and task routing when a notification is opened.',
+                ProjectDetailsKind.calorieTracker =>
+                  'Keep food entries in a local list without database or API storage. Validate names and positive calorie amounts, then recalculate total and remaining calories against the 2,000 kcal goal after additions and deletions.',
+                ProjectDetailsKind.personalExpenseTracker =>
+                  'Persist transactions in the local Sqflite database and support create, read, update, and delete operations. Recalculate income, expenses, and balance from the transaction list.',
               },
               style: const TextStyle(
                   color: AppColors.muted, fontSize: 11, height: 1.6),

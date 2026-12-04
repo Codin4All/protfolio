@@ -23,9 +23,9 @@ class _ProjectsHeading extends StatelessWidget {
           TextSpan(
             text: 'Case Studies',
             style: TextStyle(
-              color: AppColors.accent,
+              color: AppColors.text,
               decoration: TextDecoration.underline,
-              decorationColor: AppColors.accent,
+              decorationColor: AppColors.text,
               decorationThickness: 1.5,
               decorationStyle: TextDecorationStyle.solid,
             ),

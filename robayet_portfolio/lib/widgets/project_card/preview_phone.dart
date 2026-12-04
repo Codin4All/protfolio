@@ -32,7 +32,7 @@ class _TaskPhone extends StatelessWidget {
                   const Text(
                     '9:41',
                     style: TextStyle(
-                        color: Color(0xFF1B2230),
+                        color: Color(0xFF222222),
                         fontSize: 5,
                         fontWeight: FontWeight.w800),
                   ),
@@ -51,7 +51,7 @@ class _TaskPhone extends StatelessWidget {
                     child: Text(
                       'Tasks',
                       style: TextStyle(
-                          color: Color(0xFF1B2230),
+                          color: Color(0xFF222222),
                           fontSize: 8,
                           fontWeight: FontWeight.w900),
                     ),
@@ -63,7 +63,7 @@ class _TaskPhone extends StatelessWidget {
               const SizedBox(height: 2),
               const Text(
                 'Today - Monday',
-                style: TextStyle(color: Color(0xFF7B8290), fontSize: 5),
+                style: TextStyle(color: Color(0xFF828282), fontSize: 5),
               ),
               const SizedBox(height: 3),
               const _PhoneTaskCard(

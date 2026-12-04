@@ -70,7 +70,7 @@ class _CompactFlowList extends StatelessWidget {
                     child: Text(
                       item.$1,
                       style: const TextStyle(
-                          color: Color(0xFFD39AFF),
+                          color: Color(0xFFADADAD),
                           fontSize: 8,
                           fontWeight: FontWeight.w800),
                     ),

@@ -15,6 +15,10 @@ class _ProjectHero extends StatelessWidget {
             ProjectDetailsKind.notes => 'NOTES APP',
             ProjectDetailsKind.flashcards => 'FLASHCARD QUIZ',
             ProjectDetailsKind.providerCart => 'SHOPPING CART',
+            ProjectDetailsKind.craftyBay => 'E-COMMERCE APP',
+            ProjectDetailsKind.temperatureConverter => 'TEMPERATURE CONVERTER',
+            ProjectDetailsKind.calorieTracker => 'CALORIE TRACKER',
+            ProjectDetailsKind.personalExpenseTracker => 'EXPENSE TRACKER',
             ProjectDetailsKind.languageLearning => 'LANGUAGE LEARNING',
             ProjectDetailsKind.randomQuotes => 'QUOTE GENERATOR',
             _ => 'TASK MANAGEMENT',
@@ -25,6 +29,10 @@ class _ProjectHero extends StatelessWidget {
       ProjectDetailsKind.notes => 'LOCAL STORAGE',
       ProjectDetailsKind.flashcards => 'STUDY TOOLS',
       ProjectDetailsKind.providerCart => 'PROVIDER STATE',
+      ProjectDetailsKind.craftyBay => 'PRODUCT DISCOVERY',
+      ProjectDetailsKind.temperatureConverter => 'UNIT CONVERSION',
+      ProjectDetailsKind.calorieTracker => 'LOCAL FOOD LOG',
+      ProjectDetailsKind.personalExpenseTracker => 'PERSONAL FINANCE',
       ProjectDetailsKind.languageLearning => 'DAILY LESSONS + QUIZZES',
       ProjectDetailsKind.randomQuotes => 'DAILY INSPIRATION',
       _ => 'ASSIGNMENT BRIEF',
@@ -42,6 +50,14 @@ class _ProjectHero extends StatelessWidget {
         'A Flutter flashcard quiz app for studying with question and answer cards, answer reveal, Previous and Next navigation, and customizable cards.',
       ProjectDetailsKind.providerCart =>
         'A Flutter shopping cart app that uses Provider and ChangeNotifier to manage local products, cart items, quantities, and totals.',
+      ProjectDetailsKind.craftyBay =>
+        'A Flutter e-commerce app journey covering product discovery, categories and brands, product details, wishlists, and cart and checkout screens.',
+      ProjectDetailsKind.temperatureConverter =>
+        'A simple Flutter temperature converter with Celsius and Fahrenheit options, input validation, and results formatted to two decimal places.',
+      ProjectDetailsKind.calorieTracker =>
+        'A Flutter calorie tracker with food entry, a daily calorie goal, and automatically updated totals for food added or removed.',
+      ProjectDetailsKind.personalExpenseTracker =>
+        'A Flutter personal finance app for tracking income and expenses, managing transaction records, and viewing an up-to-date balance.',
       ProjectDetailsKind.languageLearning =>
         'An interactive Flutter language learning app with daily lessons, vocabulary and grammar categories, translation and pronunciation practice, quizzes, and progress tracking.',
       ProjectDetailsKind.randomQuotes =>
@@ -182,7 +198,7 @@ class _MetaBadge extends StatelessWidget {
             Text(
               label,
               style: TextStyle(
-                color: color,
+                color: AppColors.text,
                 fontSize: 9,
                 fontWeight: FontWeight.w800,
                 letterSpacing: 0.35,

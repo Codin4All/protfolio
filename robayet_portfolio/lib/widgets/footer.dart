@@ -6,5 +6,4 @@ import 'social_links.dart';
 
 part 'footer/section.dart';
 part 'footer/brand.dart';
-part 'footer/navigation.dart';
 part 'footer/contact.dart';

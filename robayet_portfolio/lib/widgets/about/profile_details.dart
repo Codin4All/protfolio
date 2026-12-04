@@ -2,9 +2,8 @@ part of '../about_section.dart';
 
 class _ProfileDetails extends StatelessWidget {
   final List<_MetricData> metrics;
-  final VoidCallback onContact;
 
-  const _ProfileDetails({required this.metrics, required this.onContact});
+  const _ProfileDetails({required this.metrics});
 
   @override
   Widget build(BuildContext context) {
@@ -38,7 +37,7 @@ class _ProfileDetails extends StatelessWidget {
         Text(
           '$ownerTitle | $ownerSubtitle',
           style: const TextStyle(
-            color: AppColors.accent,
+            color: AppColors.text,
             fontSize: 15,
             fontWeight: FontWeight.w700,
           ),
@@ -71,25 +70,14 @@ class _ProfileDetails extends StatelessWidget {
             ],
           );
         }),
-        const SizedBox(height: 25),
-        Wrap(
-          spacing: 16,
-          runSpacing: 12,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          children: [
-            GradientButton(
-              label: 'Contact Me',
-              icon: Icons.mail_outline_rounded,
-              onPressed: onContact,
-            ),
-            if (cvUrl.isNotEmpty)
-              OutlinedButton.icon(
-                onPressed: () => openLink(cvUrl),
-                icon: const Icon(Icons.download_rounded, size: 18),
-                label: const Text('Download Resume'),
-              ),
-          ],
-        ),
+        if (cvUrl.isNotEmpty) ...[
+          const SizedBox(height: 25),
+          OutlinedButton.icon(
+            onPressed: () => openLink(cvUrl),
+            icon: const Icon(Icons.download_rounded, size: 18),
+            label: const Text('Download Resume'),
+          ),
+        ],
       ],
     );
   }

@@ -24,7 +24,6 @@ class _DevelopmentProcessSectionState extends State<DevelopmentProcessSection> {
       background: AppColors.bg,
       eyebrowPill: true,
       showHeadingAccent: false,
-      gradientTitle: false,
       ambientGlow: AppColors.violet,
       child: Column(
         children: [
@@ -49,7 +48,7 @@ class _DevelopmentProcessSectionState extends State<DevelopmentProcessSection> {
                       'Click down arrow to view 4-branch tree',
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                        color: AppColors.accent.withValues(alpha: 0.72),
+                        color: AppColors.text,
                         fontSize: 11,
                         fontFamily: 'monospace',
                         letterSpacing: 0.15,

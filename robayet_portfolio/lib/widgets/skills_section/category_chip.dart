@@ -35,21 +35,11 @@ class _SkillCategoryChip extends StatelessWidget {
               curve: Curves.easeOutCubic,
               padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 9),
               decoration: BoxDecoration(
-                gradient: selected ? AppColors.accentGradient : null,
-                color: selected ? null : AppColors.surface,
+                color: selected ? AppColors.buttonBlue : AppColors.surface,
                 borderRadius: BorderRadius.circular(24),
                 border: Border.all(
                   color: selected ? Colors.transparent : AppColors.border,
                 ),
-                boxShadow: selected
-                    ? [
-                        BoxShadow(
-                          color: AppColors.violet.withValues(alpha: 0.2),
-                          blurRadius: 15,
-                          offset: const Offset(0, 5),
-                        ),
-                      ]
-                    : const [],
               ),
               child: Row(
                 mainAxisSize: MainAxisSize.min,

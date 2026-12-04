@@ -150,7 +150,7 @@ class _TaskPreviewBadge extends StatelessWidget {
             Text(
               label,
               style: TextStyle(
-                color: color,
+                color: AppColors.text,
                 fontSize: 9 * scale,
                 fontWeight: FontWeight.w800,
               ),
@@ -227,7 +227,7 @@ class _TaskPreviewDashboard extends StatelessWidget {
                   child: Text(
                     '4 TOTAL',
                     style: TextStyle(
-                      color: AppColors.accent,
+                      color: AppColors.text,
                       fontSize: 6 * scale,
                       fontWeight: FontWeight.w900,
                     ),
@@ -409,7 +409,7 @@ class _TaskPreviewPhone extends StatelessWidget {
                       Text(
                         '9:41',
                         style: TextStyle(
-                          color: const Color(0xFF1B2230),
+                          color: const Color(0xFF222222),
                           fontSize: 6 * scale,
                           fontWeight: FontWeight.w800,
                         ),
@@ -429,7 +429,7 @@ class _TaskPreviewPhone extends StatelessWidget {
                         child: Text(
                           'Tasks',
                           style: TextStyle(
-                            color: const Color(0xFF1B2230),
+                            color: const Color(0xFF222222),
                             fontSize: 10 * scale,
                             fontWeight: FontWeight.w900,
                           ),
@@ -443,7 +443,7 @@ class _TaskPreviewPhone extends StatelessWidget {
                   Text(
                     'Today - Monday',
                     style: TextStyle(
-                        color: const Color(0xFF7B8290), fontSize: 6 * scale),
+                        color: const Color(0xFF828282), fontSize: 6 * scale),
                   ),
                   SizedBox(height: 6 * scale),
                   _PhoneTaskPreview(
@@ -518,7 +518,7 @@ class _PhoneTaskPreview extends StatelessWidget {
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(
-                      color: const Color(0xFF272C35),
+                      color: const Color(0xFF2C2C2C),
                       fontSize: 5.5 * scale,
                       height: 1.1,
                       fontWeight: FontWeight.w800,
@@ -528,7 +528,7 @@ class _PhoneTaskPreview extends StatelessWidget {
                   Text(
                     'Due today',
                     style: TextStyle(
-                        color: const Color(0xFF858C99), fontSize: 5 * scale),
+                        color: const Color(0xFF8B8B8B), fontSize: 5 * scale),
                   ),
                 ],
               ),
@@ -712,7 +712,7 @@ class _TaskManagerApiPanel extends StatelessWidget {
             Text(
               'TASK FIELDS',
               style: TextStyle(
-                color: AppColors.accent,
+                color: AppColors.text,
                 fontSize: 9,
                 fontWeight: FontWeight.w800,
                 letterSpacing: 1.1,
@@ -794,7 +794,7 @@ class _TaskManagerFlowList extends StatelessWidget {
                     child: Text(
                       item.$1,
                       style: const TextStyle(
-                        color: Color(0xFFD39AFF),
+                        color: Color(0xFFADADAD),
                         fontSize: 8,
                         fontWeight: FontWeight.w800,
                       ),
