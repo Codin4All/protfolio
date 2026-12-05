@@ -71,7 +71,7 @@ class _ProfileDetails extends StatelessWidget {
         if (cvUrl.isNotEmpty) ...[
           const SizedBox(height: 25),
           OutlinedButton.icon(
-            onPressed: () => openLink(cvUrl),
+            onPressed: () => openAndDownloadCv(context),
             icon: const Icon(Icons.download_rounded, size: 18),
             label: const Text('Download Resume'),
           ),

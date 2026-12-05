@@ -14,8 +14,9 @@ const phoneNumber = '01568196458';
 const contactLocation = 'Rupnagar, Mirpur 2, Dhaka';
 const phoneUrl = 'tel:+8801568196458';
 
-/// Add a CV link when the resume file is ready.
+/// Place the PDF at `web/cv.pdf`, then set this to `cv.pdf`.
 const cvUrl = '';
+const cvFileName = 'Robayet-Ferodus-CV.pdf';
 
 const navItems = [
   'Home',

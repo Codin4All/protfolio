@@ -50,6 +50,19 @@ class NavDrawer extends StatelessWidget {
                   onSelect(i);
                 },
               ),
+            ListTile(
+              leading: const Icon(Icons.download_rounded, size: 20),
+              title: const Text('CV',
+                  style: TextStyle(fontWeight: FontWeight.w600)),
+              contentPadding:
+                  const EdgeInsets.symmetric(horizontal: 12, vertical: 2),
+              shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(12)),
+              onTap: () {
+                Navigator.pop(context);
+                openAndDownloadCv(context);
+              },
+            ),
           ],
         ),
       ),

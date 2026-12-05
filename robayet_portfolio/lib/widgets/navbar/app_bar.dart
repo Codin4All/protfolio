@@ -102,6 +102,23 @@ class Navbar extends StatelessWidget implements PreferredSizeWidget {
                     height: 44,
                     onPressed: () => onSelect(6),
                   ),
+                if (width >= 760) ...[
+                  const SizedBox(width: 10),
+                  OutlinedButton.icon(
+                    onPressed: () => openAndDownloadCv(context),
+                    icon: const Icon(Icons.download_rounded, size: 18),
+                    label: const Text('CV'),
+                    style: OutlinedButton.styleFrom(
+                      foregroundColor: AppColors.text,
+                      backgroundColor: AppColors.surface,
+                      side: const BorderSide(color: AppColors.border),
+                      padding: const EdgeInsets.symmetric(horizontal: 18),
+                      minimumSize: const Size(0, 44),
+                      shape: const StadiumBorder(),
+                      textStyle: const TextStyle(fontWeight: FontWeight.w700),
+                    ),
+                  ),
+                ],
                 if (compact) ...[
                   const SizedBox(width: 10),
                   Builder(

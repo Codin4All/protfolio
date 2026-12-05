@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Portfolio - Web Server Preview",
+      "request": "launch",
+      "type": "dart",
+      "program": "robayet_portfolio/lib/main.dart",
+      "cwd": "${workspaceFolder}/robayet_portfolio",
+      "deviceId": "web-server",
+      "noDebug": true,
+      "toolArgs": [
+        "--web-hostname=127.0.0.1",
+        "--web-port=7357"
+      ]
+    }
+  ]
+}
